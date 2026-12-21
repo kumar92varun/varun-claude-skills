@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ICANotes weekly project health</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<!--
+TEMPLATE for the weekly project health report (layout A, approved by Varun).
+Copy to project/Main.dc.html in a Design canvas. Replace ONLY the content
+(names, dates, texts, statuses). Keep structure, sizes, fonts and colours.
+Status colour swap per element:
+  green  #1f9d62  word #0e6b40  tint #e3f4ea  chip text #ffffff
+  amber  #e8a317  word #8a5a00  tint #fdf0d5  chip text #3d2800
+  red    #c0392b  word #8f1d14  tint #fbe4e1  chip text #ffffff
+  blue (upcoming) #2f6fdb word #1f4fa3 · purple (AI) #ece8fb word #4a3a9a
+Remove, never leave empty: unknown Account/snapshot fields, unused cards,
+unused risk cards (3 max). Keep the whole page under about 1000px tall.
+-->
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:'Manrope',system-ui,sans-serif;}
+</style>
+</helmet>
+<div style="width:794px;height:1123px;box-sizing:border-box;background:#f4f6f9;color:#12263f;font-family:'Manrope',system-ui,sans-serif;display:flex;flex-direction:column;overflow:hidden">
+
+<!-- HEADER BAND -->
+<div style="background:#12263f;color:#ffffff;padding:28px 44px 20px 44px;display:flex;flex-direction:column;gap:14px">
+<div style="display:flex;justify-content:space-between;align-items:flex-start;gap:24px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<div style="font-size:12px;font-weight:700;letter-spacing:1.5px;color:#a9bcd3">WEEKLY PROJECT HEALTH</div>
+<h1 style="margin:0;font-size:34px;line-height:1.1;font-weight:800">ICANotes</h1>
+<div style="font-size:13px;color:#c9d6e6;font-weight:500">Week of 14 Dec 2026 · Meeting 18 Dec · Update from Pankaj Dhandar, QA</div>
+</div>
+<div style="display:flex;flex-direction:column;align-items:flex-end;gap:8px">
+<div style="background:#1f9d62;color:#ffffff;font-size:18px;font-weight:800;letter-spacing:1px;padding:10px 20px;border-radius:999px">ON TRACK</div>
+<div style="display:flex;align-items:center;gap:6px;font-size:12px;color:#c9d6e6;font-weight:600"><span>Trend</span><span style="width:12px;height:12px;border-radius:50%;background:#1f9d62;display:inline-block"></span><span>first report</span></div>
+</div>
+</div>
+<div style="font-size:15px;line-height:1.5;font-weight:600;color:#ffffff;border-top:1px solid #3a5272;padding-top:14px">Sprint 91 shipped on 16 Dec and the team is on routine hotfixes. No blockers, no escalations. No management decision needed this week.</div>
+</div>
+
+<div style="padding:18px 44px 0 44px;display:flex;flex-direction:column;gap:14px;flex:1">
+
+<!-- HEALTH TILES -->
+<div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px">
+<div style="background:#ffffff;border-radius:10px;border-top:6px solid #1f9d62;padding:12px 12px 14px 12px;display:flex;flex-direction:column;gap:4px;box-shadow:0 1px 2px rgba(18,38,63,0.12)">
+<div style="font-size:11px;font-weight:700;letter-spacing:1px;color:#4a5d75">DELIVERY</div>
+<div style="font-size:15px;font-weight:800;color:#0e6b40">On track</div>
+<div style="font-size:12px;line-height:1.4;color:#33465e;font-weight:500">Sprint 91 released Wednesday</div>
+</div>
+<div style="background:#ffffff;border-radius:10px;border-top:6px solid #1f9d62;padding:12px 12px 14px 12px;display:flex;flex-direction:column;gap:4px;box-shadow:0 1px 2px rgba(18,38,63,0.12)">
+<div style="font-size:11px;font-weight:700;letter-spacing:1px;color:#4a5d75">QUALITY</div>
+<div style="font-size:15px;font-weight:800;color:#0e6b40">On track</div>
+<div style="font-size:12px;line-height:1.4;color:#33465e;font-weight:500">Cross-patient bugs closed</div>
+</div>
+<div style="background:#ffffff;border-radius:10px;border-top:6px solid #1f9d62;padding:12px 12px 14px 12px;display:flex;flex-direction:column;gap:4px;box-shadow:0 1px 2px rgba(18,38,63,0.12)">
+<div style="font-size:11px;font-weight:700;letter-spacing:1px;color:#4a5d75">TEAM</div>
+<div style="font-size:15px;font-weight:800;color:#0e6b40">On track</div>
+<div style="font-size:12px;line-height:1.4;color:#33465e;font-weight:500">No blockers raised</div>
+</div>
+<div style="background:#ffffff;border-radius:10px;border-top:6px solid #e8a317;padding:12px 12px 14px 12px;display:flex;flex-direction:column;gap:4px;box-shadow:0 1px 2px rgba(18,38,63,0.12)">
+<div style="font-size:11px;font-weight:700;letter-spacing:1px;color:#4a5d75">CLIENT</div>
+<div style="font-size:15px;font-weight:800;color:#8a5a00">Watch</div>
+<div style="font-size:12px;line-height:1.4;color:#33465e;font-weight:500">New COO, CTO due in January</div>
+</div>
+<div style="background:#ffffff;border-radius:10px;border-top:6px solid #1f9d62;padding:12px 12px 14px 12px;display:flex;flex-direction:column;gap:4px;box-shadow:0 1px 2px rgba(18,38,63,0.12)">
+<div style="font-size:11px;font-weight:700;letter-spacing:1px;color:#4a5d75">GROWTH</div>
+<div style="font-size:15px;font-weight:800;color:#0e6b40">Opportunity</div>
+<div style="font-size:12px;line-height:1.4;color:#33465e;font-weight:500">AI-led QA from Q1</div>
+</div>
+</div>
+
+<!-- THIS WEEK -->
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px">
+<div style="background:#ffffff;border-radius:10px;border-left:6px solid #1f9d62;padding:12px 14px;display:flex;flex-direction:column;gap:4px;box-shadow:0 1px 2px rgba(18,38,63,0.12)"><div style="font-size:11px;font-weight:800;letter-spacing:1px;color:#0e6b40">DELIVERED</div><div style="font-size:12.5px;line-height:1.45;font-weight:500">Sprint 91 major release shipped. Bugs found after it, including cross-patient ones, were closed.</div></div>
+<div style="background:#ffffff;border-radius:10px;border-left:6px solid #e8a317;padding:12px 14px;display:flex;flex-direction:column;gap:4px;box-shadow:0 1px 2px rgba(18,38,63,0.12)"><div style="font-size:11px;font-weight:800;letter-spacing:1px;color:#8a5a00">WATCH</div><div style="font-size:12.5px;line-height:1.45;font-weight:500">Client leadership is changing. Team structure may shift from January. No effect on current work.</div></div>
+<div style="background:#ffffff;border-radius:10px;border-left:6px solid #2f6fdb;padding:12px 14px;display:flex;flex-direction:column;gap:4px;box-shadow:0 1px 2px rgba(18,38,63,0.12)"><div style="font-size:11px;font-weight:800;letter-spacing:1px;color:#1f4fa3">NEXT</div><div style="font-size:12.5px;line-height:1.45;font-weight:500">Hotfixes and bug tickets through the holidays. Planned work restarts after Christmas.</div></div>
+</div>
+
+<!-- ATTENTION BAR -->
+<div style="background:#e3f4ea;border:2px solid #1f9d62;border-radius:10px;padding:11px 18px;display:flex;align-items:center;gap:16px">
+<div style="font-size:12px;font-weight:800;letter-spacing:1.2px;color:#0e6b40;white-space:nowrap">NEEDS MANAGEMENT ATTENTION</div>
+<div style="font-size:15px;font-weight:800;color:#0e6b40;white-space:nowrap">Nothing this week</div>
+<div style="font-size:12.5px;line-height:1.4;font-weight:500;color:#1d3b2e">No escalations, no blockers, no client dissatisfaction raised.</div>
+</div>
+
+<!-- RISKS AND OPPORTUNITIES -->
+<div style="display:flex;flex-direction:column;gap:8px">
+<div style="font-size:12px;font-weight:800;letter-spacing:1.2px;color:#4a5d75">RISKS AND OPPORTUNITIES</div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px">
+<div style="background:#fdf0d5;border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;border:1px solid #e8a317">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:11px;font-weight:800;letter-spacing:1px;color:#8a5a00">RISK</span><span style="background:#e8a317;color:#3d2800;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px">MEDIUM</span></div>
+<div style="font-size:12.5px;line-height:1.45;font-weight:600;color:#3d2800">Client leadership change may alter team structure and priorities from January.</div>
+</div>
+<div style="background:#e3f4ea;border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;border:1px solid #1f9d62">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:11px;font-weight:800;letter-spacing:1px;color:#0e6b40">OPPORTUNITY</span><span style="background:#1f9d62;color:#ffffff;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px">STRONG</span></div>
+<div style="font-size:12.5px;line-height:1.45;font-weight:600;color:#12351f">Client moves QA to AI-generated tickets and test cases next quarter. Two SDET engineers already run automation.</div>
+</div>
+<div style="background:#e3f4ea;border-radius:10px;padding:12px 14px;display:flex;flex-direction:column;gap:6px;border:1px solid #1f9d62">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="font-size:11px;font-weight:800;letter-spacing:1px;color:#0e6b40">OPPORTUNITY</span><span style="background:#6bbf93;color:#0a2f1c;font-size:11px;font-weight:800;padding:3px 9px;border-radius:999px">WEAK</span></div>
+<div style="font-size:12.5px;line-height:1.45;font-weight:600;color:#12351f">New CTO in January: early introduction chance for Crownstack leadership.</div>
+</div>
+</div>
+</div>
+
+<!-- SNAPSHOT + TEAM + CALENDAR -->
+<div style="display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:14px">
+<div style="background:#ffffff;border-radius:10px;padding:14px 18px;display:flex;flex-direction:column;gap:10px;box-shadow:0 1px 2px rgba(18,38,63,0.12)">
+<div style="font-size:12px;font-weight:800;letter-spacing:1.2px;color:#4a5d75">TEAM</div>
+<div style="display:flex;flex-direction:column;gap:3px"><div style="font-size:13px;font-weight:800">Pankaj Dhandar, QA</div><div style="font-size:12.5px;line-height:1.45;font-weight:500;color:#33465e">Last week: shipped Sprint 91, closed team-related bugs. This week: hotfixes and bug tickets.</div></div>
+<div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;border-top:1px solid #d5dde8;padding-top:10px">
+<div style="display:flex;flex-direction:column;gap:2px"><div style="font-size:10.5px;font-weight:700;letter-spacing:0.8px;color:#4a5d75">TEAM SIZE</div><div style="font-size:12.5px;font-weight:700;color:#8a5a00">[to confirm]</div></div>
+<div style="display:flex;flex-direction:column;gap:2px"><div style="font-size:10.5px;font-weight:700;letter-spacing:0.8px;color:#4a5d75">ENGAGEMENT</div><div style="font-size:12.5px;font-weight:700;color:#8a5a00">[to confirm]</div></div>
+<div style="display:flex;flex-direction:column;gap:2px"><div style="font-size:10.5px;font-weight:700;letter-spacing:0.8px;color:#4a5d75">CONTRACT END</div><div style="font-size:12.5px;font-weight:700;color:#8a5a00">[to confirm]</div></div>
+<div style="display:flex;flex-direction:column;gap:2px"><div style="font-size:10.5px;font-weight:700;letter-spacing:0.8px;color:#4a5d75">NEXT MILESTONE</div><div style="font-size:12.5px;font-weight:700">QA automation, Q1</div></div>
+</div>
+</div>
+
+<div style="background:#ffffff;border-radius:10px;padding:14px 18px;display:flex;flex-direction:column;gap:10px;box-shadow:0 1px 2px rgba(18,38,63,0.12)">
+<div style="font-size:12px;font-weight:800;letter-spacing:1.2px;color:#4a5d75">NEXT 3 WEEKS</div>
+<div style="display:flex;flex-direction:column;gap:7px">
+<div style="display:flex;align-items:center;gap:10px"><span style="background:#fdf0d5;color:#8a5a00;font-size:12px;font-weight:800;padding:4px 8px;border-radius:6px;min-width:52px;text-align:center">24 Dec</span><span style="font-size:12.5px;font-weight:500">Christmas Eve, US clients often off</span></div>
+<div style="display:flex;align-items:center;gap:10px"><span style="background:#fdf0d5;color:#8a5a00;font-size:12px;font-weight:800;padding:4px 8px;border-radius:6px;min-width:52px;text-align:center">25 Dec</span><span style="font-size:12.5px;font-weight:500">Christmas, India and US</span></div>
+<div style="display:flex;align-items:center;gap:10px"><span style="background:#fdf0d5;color:#8a5a00;font-size:12px;font-weight:800;padding:4px 8px;border-radius:6px;min-width:52px;text-align:center">1 Jan</span><span style="font-size:12.5px;font-weight:500">New Year's Day, US</span></div>
+</div>
+</div>
+</div>
+
+</div>
+
+<!-- AI SUGGESTIONS CARD (inside the page margins, never full-bleed) -->
+<div style="background:#ece8fb;border-radius:10px;padding:14px 18px;display:flex;flex-direction:column;gap:6px;margin:12px 44px 24px 44px">
+<div style="font-size:12px;font-weight:800;letter-spacing:1.2px;color:#4a3a9a">SUGGESTED BY AI · NOT DISCUSSED IN THE MEETING</div>
+<div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px">
+<div style="font-size:12.5px;line-height:1.45;font-weight:600;color:#2a2058"><span style="font-weight:800">Leadership.</span> Arrange an introduction with the new CTO in January.</div>
+<div style="font-size:12.5px;line-height:1.45;font-weight:600;color:#2a2058"><span style="font-weight:800">Growth.</span> Pitch SDET and QA automation capacity for Q1.</div>
+<div style="font-size:12.5px;line-height:1.45;font-weight:600;color:#2a2058"><span style="font-weight:800">Planning.</span> Keep demos and releases off 24 and 25 Dec and 1 Jan.</div>
+</div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":794,"height":1123}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>
